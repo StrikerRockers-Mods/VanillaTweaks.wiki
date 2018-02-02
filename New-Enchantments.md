@@ -1,5 +1,3 @@
-**New Enchantments**
-
 * Nimble and Hops: These enchantments go on your boots, and can go all the way up to level 3. Each level adds a bit to your movement speed and jump height, respectively.
 * Vigor: Goes on your chestplate. It will grant the wearer a one heart max health increase per enchantment level, maximum of 3.
 * Veteran: Goes on your head, instantly increasing your knowledge! It will attract all experience orbs in a 32-block radius towards you!
