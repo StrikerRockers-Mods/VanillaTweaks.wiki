@@ -1,0 +1,14 @@
+* Sit on slabs and stairs by right clicking with an empty hand.
+* Nether is Less Dangerous as there are no is Lava Pockets.
+* You can now right-click already placed signs to edit them.
+* Shift+right-clicking already placed signs clears them.
+* More realistic predator/prey relationships! When ocelots kill chickens, the chickens won't drop meat! Same for wolves and sheep!
+* Enhanced nether portals !
+* Mob Spawners drop themselves when you use silk touch
+* Command blocks can be found in the redstone creative tab. Dragon eggs can be found in the decorations tab.
+* Buttons are named according to their material! (E.g. stone/wooden buttons)
+* Wool can be back-crafted into 4 string.
+* Sponges dry in the nether.
+* Hoe acts as sickle.
+* Better recipes for stairs,stone tools and chest.
+* Shift right click an armor stand to swap its armor with your's.
