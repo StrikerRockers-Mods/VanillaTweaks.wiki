@@ -1,4 +1,3 @@
-# Enhanced Mob Drops
 * Named mobs will drop their name tags.
 * Bats drop leather.
 * Endermen drop their held blocks.
