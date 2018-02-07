@@ -12,3 +12,4 @@
 * Hoe acts as sickle.
 * Better recipes for stairs,stone tools and chest.
 * Shift right click an armor stand to swap its armor with your's.
+* Seeds will plant themselves after a (randomly-determined) couple of seconds delay. Farms can now be more easily automated!
