@@ -1,5 +1,5 @@
 * Sit on slabs and stairs by right clicking with an empty hand.
-* Nether is Less Dangerous as there are no is Lava Pockets.
+* Nether is Less Dangerous as there are no Lava Pockets.
 * You can now right-click already placed signs to edit them.
 * Shift+right-clicking already placed signs clears them.
 * More realistic predator/prey relationships! When ocelots kill chickens, the chickens won't drop meat! Same for wolves and sheep!
