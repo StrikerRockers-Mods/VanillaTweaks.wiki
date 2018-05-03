@@ -7,6 +7,7 @@
 * Mob Spawners drop themselves when you use silk touch.
 * Command blocks can be found in the redstone creative tab. Dragon eggs can be found in the decorations tab.
 * Buttons are named according to their material! (E.g. stone/wooden buttons)
+* Potion and enchantment level roman numerals now are localized up to level 255.
 * Wool can be back-crafted into 4 string.
 * Sponges dry in the nether.
 * Hoe acts as sickle.
