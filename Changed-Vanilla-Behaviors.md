@@ -3,7 +3,6 @@
 * You can now right-click already placed signs to edit them.
 * Shift+right-clicking already placed signs clears them.
 * More realistic predator/prey relationships! When ocelots kill chickens, the chickens won't drop meat! Same for wolves and sheep!
-* Enhanced nether portals !
 * Mob Spawners drop themselves when you use silk touch.
 * Command blocks can be found in the redstone creative tab. Dragon eggs can be found in the decorations tab.
 * Buttons are named according to their material! (E.g. stone/wooden buttons)
