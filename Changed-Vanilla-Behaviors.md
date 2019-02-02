@@ -16,3 +16,4 @@
 * Gui's now dont move due to having potion effects.
 * TNT placed next to lava will ignite itelf.
 * Fire arrows when hit on block sets the block above on fire.
+* Wet sponges on being squished set adjacent block as water if it's air.
