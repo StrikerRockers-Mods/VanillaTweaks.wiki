@@ -14,3 +14,5 @@
 * Shift right click an armor stand to swap its armor with your's.
 * Seeds will plant themselves after a (randomly-determined) couple of seconds delay. Farms can now be more easily automated!
 * Gui's now dont move due to having potion effects.
+* TNT placed next to lava will ignite itelf.
+* Fire arrows when hit on block sets the block above on fire.
